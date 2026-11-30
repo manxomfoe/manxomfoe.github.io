@@ -21,7 +21,7 @@ Reading Time: **2 minutes**
 
 ## The Problem
 
-Managing Figma AI token allocations at Docusign meant balancing active design and prototyping demand against billing groups, credit pricing and model math, and governance with DTS and Finance. Users rarely checked their remaining credit balance proactively, so running low or out triggered ad-hoc back-and-forth threads to establish what they needed the tokens for, how much they required, and which project, team, or pillar should own the request. The exact follow-up questions shifted depending on where the request landed in the monthly cycle, and final sizing still required a human decision grounded in the account's live credit balance.
+Managing Figma AI token allocations at Docusign meant balancing active design and prototyping demand against billing groups, credit pricing, model math, and governance with IT and Finance. Users rarely checked their remaining credit balance proactively, so running low or out triggered ad-hoc back-and-forth threads to establish what they needed the tokens for, how much they required, and which project, team, or pillar should own the request. The exact follow-up questions shifted depending on where the request landed in the monthly cycle, and final sizing still required a human decision grounded in the account's live credit balance.
 
 ## Goals
 
