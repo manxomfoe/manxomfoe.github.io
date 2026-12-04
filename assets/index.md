@@ -1,1 +1,1 @@
-- [Resume - Brian Duchek, Design Operations Technologist.pdf](/assets/Resume%20-%20Brian%20Duchek%2C%20Design%20Operations%20Technologist.pdf)
+- [Resume - Brian Duchek, Design Operations Lead.pdf](/assets/Resume%20-%20Brian%20Duchek%2C%20Design%20Operations%20Lead.pdf)
