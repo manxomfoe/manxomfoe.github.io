@@ -1,4 +1,4 @@
-## Hello! I’m Brian—a UX Design Operations Leader and systems-thinker with a background in design, front end development, and operational strategy. 
+## Hello! I’m Brian—a UX Design Operations Leader and systems thinker with a background in design, front end development, and operational strategy. 
 
 Driven by a natural alignment of **Strategic Thinking** and **Executing** strengths, I thrive at the intersection of creative discovery, continuous technical learning, and complex operational architecture. Most recently at **Docusign**, I specialized in turning organizational complexity into integrated operating infrastructure. Building enterprise tooling ecosystems, automating workflows, and establishing safe guardrails for AI-native design were my recent highlights.
 
