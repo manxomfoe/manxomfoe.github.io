@@ -1,6 +1,6 @@
-## Hello! I’m Brian—a Design Operations Technologist and UX Leader with a background crossing design, software engineering, and operational strategy. 
+## Hello! I’m Brian—a UX Design Operations Leader and systems thinkier with a background in design, front end development, and operational strategy. 
 
-Driven by a natural alignment of **Strategic Thinking** and **Executing** strengths, I thrive at the intersection of creative discovery, continuous technical learning, and complex operational architecture. Most recently at **Docusign**, I specialized in turning organizational complexity into seamless operating infrastructure. Building enterprise tooling ecosystems, automating workflows, and establishing safe guardrails for AI-native design were some recent highlights.
+Driven by a natural alignment of **Strategic Thinking** and **Executing** strengths, I thrive at the intersection of creative discovery, continuous technical learning, and complex operational architecture. Most recently at **Docusign**, I specialized in turning organizational complexity into integrated operating infrastructure. Building enterprise tooling ecosystems, automating workflows, and establishing safe guardrails for AI-native design were my recent highlights.
 
 This is my third act, to be fair. While my first act was in music, my second began as a _producer_ for the emerging web, growing into a full-blown front-end development career before pivoting into product design and UX management. 
 
