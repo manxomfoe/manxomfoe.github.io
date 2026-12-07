@@ -12,6 +12,7 @@ Learn more [about] my work from the case studies below, or by viewing my [resume
 
 - [From Shadow IT to Enterprise Pilot](/posts/From_Shadow_IT_to_Enterprise_Pilot.md)
 - [Automating Figma AI Credit Triage](/posts/Automating_Figma_AI_Credit_Triage.md)
+- [Why Designers Skip the After-Action Review](/posts/Why_Designers_Skip_the_After_Action_Review.md)
 
 ---
 
