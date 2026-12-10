@@ -108,6 +108,9 @@ h5, h6 { font-size: 1rem; }
 
 ul, ol { padding-left: 1.4rem; }
 li { margin-bottom: 0.35rem; }
+.task-list { padding-left: 0; }
+.task-list-item { list-style: none; }
+.task-list-item-checkbox { margin: 0 0.5rem 0 0; }
 li > ul, li > ol { margin: 0.35rem 0 0; }
 
 hr {
@@ -203,11 +206,24 @@ sup { line-height: 0; }
   display: block;
   padding: 1rem 0;
   font-size: 1.15rem;
-  font-weight: 600;
-  line-height: 1.3;
-  color: var(--text);
-  text-decoration: none;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
-.home #case-studies + ul > li > a:hover { color: var(--link); }
+.home #case-studies + ul > li > a:hover { text-decoration-thickness: 2px; }
 
 .home h4 { font-weight: 400; font-size: 1.05rem; }
+
+/* About page headshot */
+.headshot {
+  display: block;
+  width: 11rem;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+  margin: 0 0 1.75rem;
+}

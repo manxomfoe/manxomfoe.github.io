@@ -1,3 +1,5 @@
+![Brian Duchek](/assets/img/headshot.jpg){: .headshot width="288" height="360"}
+
 Here you can learn even __more__ about me…
 
 Things like:
