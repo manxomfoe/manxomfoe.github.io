@@ -9,3 +9,65 @@ Things like:
 - [ ] My particular super-powers
 - [ ] What I like to do with free time
 - [ ] How and where I get recharged and excited about work
+
+## Industry experience
+
+<ul class="employers">
+  <li>
+    <span class="employer-logo"><img src="/assets/img/logos/docusign.svg" alt=""></span>
+    <span class="employer-text">
+      <span class="employer-name">Docusign</span>
+      <span class="employer-industry">SaaS: eSignature (B2C) and real estate transaction software (B2B)</span>
+    </span>
+  </li>
+  <li>
+    <span class="employer-logo no-logo"></span>
+    <span class="employer-text">
+      <span class="employer-name">Radius Innovation</span>
+      <span class="employer-industry">Product design consultancy, for a client in commercial and industrial laundry appliances</span>
+    </span>
+  </li>
+  <li>
+    <span class="employer-logo no-logo"></span>
+    <span class="employer-text">
+      <span class="employer-name">KeHE Distributors</span>
+      <span class="employer-industry">Wholesale food and grocery distribution</span>
+    </span>
+  </li>
+  <li>
+    <span class="employer-logo no-logo"></span>
+    <span class="employer-text">
+      <span class="employer-name">Bravas Worldwide</span>
+      <span class="employer-industry">Boutique agency: e-commerce and custom software design</span>
+    </span>
+  </li>
+  <li>
+    <span class="employer-logo no-logo"></span>
+    <span class="employer-text">
+      <span class="employer-name">Sears Holdings</span>
+      <span class="employer-industry">Retail, e-commerce and service applications</span>
+    </span>
+  </li>
+  <li>
+    <span class="employer-logo"><img src="/assets/img/logos/apptio.png" alt=""></span>
+    <span class="employer-text">
+      <span class="employer-name">Apptio</span>
+      <span class="employer-industry">Enterprise SaaS: IT financial management</span>
+    </span>
+  </li>
+  <li>
+    <span class="employer-logo"><img src="/assets/img/logos/hpe.svg" alt=""></span>
+    <span class="employer-text">
+      <span class="employer-name">Hewlett Packard Enterprise, Opsware and iConclude</span>
+      <span class="employer-industry">Enterprise IT automation software</span>
+      <span class="employer-note">One line of work across two acquisitions: Opsware bought iConclude in 2007, and HP bought Opsware later that year.</span>
+    </span>
+  </li>
+  <li>
+    <span class="employer-logo"><img src="/assets/img/logos/united.png" alt=""></span>
+    <span class="employer-text">
+      <span class="employer-name">United Airlines</span>
+      <span class="employer-industry">Airline and travel</span>
+    </span>
+  </li>
+</ul>

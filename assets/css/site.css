@@ -227,3 +227,43 @@ sup { line-height: 0; }
   border-radius: 4px;
   margin: 0 0 1.75rem;
 }
+
+/* About page: industry experience */
+.employers {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+.employers > li {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+  margin: 0;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.employer-logo { display: flex; align-items: center; }
+.employer-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 2rem;
+  width: auto;
+  height: auto;
+  filter: brightness(0);
+  opacity: 0.62;
+}
+.employer-logo.no-logo { min-height: 1px; }
+.employer-text { display: block; }
+.employer-name { display: block; font-weight: 600; line-height: 1.3; }
+.employer-industry { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.45; }
+.employer-note { display: block; color: var(--muted); font-size: 0.85rem; line-height: 1.45; margin-top: 0.3rem; }
+
+@media (prefers-color-scheme: dark) {
+  .employer-logo img { filter: brightness(0) invert(1); opacity: 0.72; }
+}
+
+@media (max-width: 30em) {
+  .employers > li { grid-template-columns: 4.75rem minmax(0, 1fr); gap: 1rem; }
+  .employer-logo img { max-height: 1.6rem; }
+}
