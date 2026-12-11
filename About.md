@@ -67,7 +67,7 @@ Things like:
     <span class="employer-logo employer-logo-pair"><img src="/assets/img/logos/united.png" alt=""><img class="logo-secondary" src="/assets/img/logos/ted.png" alt=""></span>
     <span class="employer-text">
       <span class="employer-name">United Airlines</span>
-      <span class="employer-industry">Airline and travel</span>
+      <span class="employer-industry">Airline and travel, B2C e-commerce and loyalty programs</span>
     </span>
   </li>
 </ul>
