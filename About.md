@@ -60,7 +60,7 @@ Things like:
     <span class="employer-text">
       <span class="employer-name">Hewlett Packard Enterprise, Opsware and iConclude</span>
       <span class="employer-industry">Enterprise IT automation software</span>
-      <span class="employer-note">One line of work across two acquisitions. Opsware bought iConclude in 2007, and HP bought Opsware later that year.</span>
+      <span class="employer-note">Opsware bought iConclude in 2007, and HP bought Opsware later that year.</span>
     </span>
   </li>
   <li>
