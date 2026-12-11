@@ -95,10 +95,10 @@ strong, b { font-weight: 600; }
 
 /* Highlighted words: raspberry background with inverted text */
 mark {
-  background: var(--highlight-bg);
+  /* Paint a band only as tall as the letters, so it clears the lines above and below */
+  background: linear-gradient(var(--highlight-bg), var(--highlight-bg)) 0 58% / 100% 1.02em no-repeat;
   color: var(--highlight-fg);
-  padding: 0.05em 0.3em;
-  border-radius: 2px;
+  padding: 0 0.3em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
