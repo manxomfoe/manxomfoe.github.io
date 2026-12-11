@@ -15,6 +15,7 @@
   --accent: #c5375b;
   --highlight-bg: #c5375b;
   --highlight-fg: #ffffff;
+  --faint: #8a8e93;
   --measure: 40rem;
 }
 
@@ -29,6 +30,7 @@
     --accent: #e3708c;
     --highlight-bg: #e3708c;
     --highlight-fg: #161718;
+    --faint: #74777c;
   }
 }
 
@@ -125,6 +127,7 @@ ul, ol { padding-left: 1.4rem; }
 li { margin-bottom: 0.35rem; }
 .task-list { padding-left: 0; }
 .task-list-item { list-style: none; }
+.task-list-item:has(> input:not(:checked)) { color: var(--faint); }
 .task-list-item-checkbox { margin: 0 0.5rem 0 0; }
 li > ul, li > ol { margin: 0.35rem 0 0; }
 
