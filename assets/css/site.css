@@ -13,6 +13,8 @@
   --surface: #f3f4f5;
   --link: #2a6a8a;
   --accent: #c5375b;
+  --highlight-bg: #c5375b;
+  --highlight-fg: #ffffff;
   --measure: 40rem;
 }
 
@@ -25,6 +27,8 @@
     --surface: #202224;
     --link: #5a9ec0;
     --accent: #e3708c;
+    --highlight-bg: #e3708c;
+    --highlight-fg: #161718;
   }
 }
 
@@ -88,6 +92,17 @@ a:hover { text-decoration-thickness: 2px; }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
 
 strong, b { font-weight: 600; }
+
+/* Highlighted words: raspberry background with inverted text */
+mark {
+  background: var(--highlight-bg);
+  color: var(--highlight-fg);
+  padding: 0.05em 0.3em;
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+mark a { color: inherit; }
 
 h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
