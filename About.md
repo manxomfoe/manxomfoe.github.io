@@ -28,7 +28,7 @@ Things like:
     </span>
   </li>
   <li>
-    <span class="employer-logo no-logo"></span>
+    <span class="employer-logo"><img class="logo-mark" src="/assets/img/logos/kehe.png" alt=""></span>
     <span class="employer-text">
       <span class="employer-name">KeHE Distributors</span>
       <span class="employer-industry">Wholesale food and grocery distribution</span>

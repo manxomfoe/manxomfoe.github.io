@@ -254,6 +254,7 @@ sup { line-height: 0; }
   opacity: 0.62;
 }
 .employer-logo img.logo-stacked { max-height: 3.25rem; }
+.employer-logo img.logo-mark { max-height: 2.5rem; }
 .employer-logo.no-logo { min-height: 1px; }
 .employer-text { display: block; }
 .employer-name { display: block; font-weight: 600; line-height: 1.3; }
@@ -268,4 +269,5 @@ sup { line-height: 0; }
   .employers > li { grid-template-columns: 4.75rem minmax(0, 1fr); gap: 1rem; }
   .employer-logo img { max-height: 1.6rem; }
   .employer-logo img.logo-stacked { max-height: 2.75rem; }
+  .employer-logo img.logo-mark { max-height: 2.25rem; }
 }
