@@ -21,7 +21,7 @@ Things like:
     </span>
   </li>
   <li>
-    <span class="employer-logo no-logo"></span>
+    <span class="employer-logo"><img class="logo-stacked" src="/assets/img/logos/radius.png" alt=""></span>
     <span class="employer-text">
       <span class="employer-name">Radius Innovation</span>
       <span class="employer-industry">Product design consultancy, for a client in commercial and industrial laundry appliances</span>
