@@ -288,3 +288,6 @@ sup { line-height: 0; }
   .employer-logo img.logo-stacked { max-height: 2.75rem; }
   .employer-logo img.logo-mark { max-height: 2.25rem; }
 }
+
+/* Home page: bold words in the intro prose take the highlight color */
+.home .content > p strong { color: var(--highlight-bg); }
