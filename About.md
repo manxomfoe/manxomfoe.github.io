@@ -42,7 +42,7 @@ Things like:
     </span>
   </li>
   <li>
-    <span class="employer-logo no-logo"></span>
+    <span class="employer-logo"><img src="/assets/img/logos/sears.png" alt=""></span>
     <span class="employer-text">
       <span class="employer-name">Sears Holdings</span>
       <span class="employer-industry">Retail, e-commerce and service applications</span>
