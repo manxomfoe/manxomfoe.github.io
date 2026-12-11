@@ -302,3 +302,7 @@ sup { line-height: 0; }
 /* Home page footnote heading matches the footnote text size */
 .home #footnote-links { font-size: 0.9rem; margin-bottom: 0.5rem; }
 .home #footnote-links + .footnotes { margin-top: 0; }
+
+/* Tighten the gap between the case study list and the rule after it */
+.home #case-studies + ul { margin-bottom: 0; }
+.home #case-studies + ul + hr { margin-top: 1.25rem; }
