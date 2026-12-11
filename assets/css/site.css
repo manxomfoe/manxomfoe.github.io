@@ -298,3 +298,7 @@ sup { line-height: 0; }
 
 /* Home page: bold words in the intro prose take the highlight color */
 .home .content > p strong { color: var(--highlight-bg); }
+
+/* Home page footnote heading matches the footnote text size */
+.home #footnote-links { font-size: 0.9rem; margin-bottom: 0.5rem; }
+.home #footnote-links + .footnotes { margin-top: 0; }
