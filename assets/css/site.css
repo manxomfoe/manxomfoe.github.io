@@ -255,6 +255,8 @@ sup { line-height: 0; }
 }
 .employer-logo img.logo-stacked { max-height: 3.25rem; }
 .employer-logo img.logo-mark { max-height: 2.5rem; }
+.employer-logo-pair { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+.employer-logo img.logo-secondary { max-height: 1rem; }
 .employer-logo.no-logo { min-height: 1px; }
 .employer-text { display: block; }
 .employer-name { display: block; font-weight: 600; line-height: 1.3; }
