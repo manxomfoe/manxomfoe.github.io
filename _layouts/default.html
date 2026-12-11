@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#161718" media="(prefers-color-scheme: dark)">
+{% seo %}
+    <link rel="preload" href="{{ "/assets/fonts/source-sans-3-latin-400-normal.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ "/assets/css/site.css?v=" | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body{% if page.url == "/" %} class="home"{% endif %}>
+    <header class="site-header">
+      <a class="site-logo" href="{{ "/" | relative_url }}">
+        <picture>
+          <source srcset="{{ "/assets/img/stylized_name_logo_dark.png" | relative_url }}" media="(prefers-color-scheme: dark)">
+          <img src="{{ site.logo | relative_url }}" alt="Brian Duchek" width="750" height="116">
+        </picture>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="{{ "/about/" | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+        <a href="{{ "/resume/" | relative_url }}">Resume</a>
+      </nav>
+    </header>
+    <main class="content">
+{{ content }}
+    </main>
+  </body>
+</html>

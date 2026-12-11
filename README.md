@@ -1,10 +1,12 @@
-## Hello! I’m Brian—a UX design operations Leader and systems thinker with a background in design, front end development, and operational strategy. 
+## Hello! I’m Brian, a UX design operations leader and <mark>systems thinker</mark>
 
-Driven by a natural alignment of **Strategic Thinking** and **Executing** strengths, I thrive at the intersection of creative discovery, continuous technical learning, and complex operational architecture. Most recently at **Docusign**, I specialized in turning organizational complexity into integrated operating infrastructure. Building enterprise tooling ecosystems, automating workflows, and establishing safe guardrails for AI-native design were my recent highlights.
+My background runs through design, front-end development and operational strategy, and the work I like best needs all three.
 
-This is my third act, to be fair. While my first act was in music, my second began as a _producer_ for the emerging web, growing into a full-blown front-end development career before pivoting into product design and UX management. 
+Most recently at **Docusign**, I took the messy, tangled parts of a large design org and turned them into systems people could actually use. That meant enterprise tooling, automated workflows, and safe guardrails for designers starting to work with AI. My strengths lean toward **Strategic Thinking** and **Executing**, which is a fancy way of saying I like to figure out the plan, then go build it.
 
-Beyond building systems for product development teams, you’ll find me performing in a local orchestra[^1], adventuring in the great outdoors[^2], and tinkering with new entrepreneurial ventures.
+This is my third act, to be fair. My first was in music. My second started as a _producer_ for the early web, grew into a full front-end development career, and then turned toward product design and UX management.
+
+When I’m not building systems for product teams, you’ll find me playing in a local orchestra[^1], adventuring in the great outdoors[^2], or tinkering with a new business idea.
 
 Learn more [about] my work from the case studies below, or by viewing my [resume].
 
