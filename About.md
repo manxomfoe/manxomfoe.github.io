@@ -35,7 +35,7 @@ Things like:
     </span>
   </li>
   <li>
-    <span class="employer-logo no-logo"></span>
+    <span class="employer-logo"><img class="logo-stacked" src="/assets/img/logos/bravas.png" alt=""></span>
     <span class="employer-text">
       <span class="employer-name">Bravas Worldwide</span>
       <span class="employer-industry">Boutique agency: e-commerce and custom software design</span>
