@@ -1,0 +1,21 @@
+{%- comment -%}
+  Card grid of posts for the home page. Any page in posts/ with a `type`
+  (Case Study or Article) in its front matter shows up here, newest first.
+  Card fields come from front matter: card_title (falls back to title),
+  type, date (first published) and reading_time.
+{%- endcomment -%}
+{%- assign cards = site.pages | where_exp: "p", "p.path contains 'posts/'" | where_exp: "p", "p.type" | sort: "date" | reverse -%}
+<ul class="post-cards">
+{%- for p in cards %}
+  {%- assign card_title = p.card_title | default: p.title %}
+  <li class="post-card">
+    <span class="post-card-type{% if p.type == 'Article' %} is-article{% endif %}">{{ p.type }}</span>
+    <h4 class="post-card-title"><a href="{{ p.url | relative_url }}">{{ card_title }}</a></h4>
+    <p class="post-card-meta">
+      <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%b %-d, %Y" }}</time>
+      {%- if p.reading_time %}<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>{{ p.reading_time }} read{% endif %}
+    </p>
+    <a class="post-card-cta" href="{{ p.url | relative_url }}" aria-hidden="true" tabindex="-1">&rarr;</a>
+  </li>
+{%- endfor %}
+</ul>

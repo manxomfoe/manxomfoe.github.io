@@ -210,30 +210,7 @@ sup { line-height: 0; }
 
 .home #case-studies { margin-top: 2.75rem; }
 
-.home #case-studies + ul {
-  list-style: none;
-  padding: 0;
-  border-top: 1px solid var(--rule);
-}
-.home #case-studies + ul > li {
-  margin: 0;
-  border-bottom: 1px solid var(--rule);
-}
-.home #case-studies + ul > li:last-child { border-bottom: 0; }
-.home #case-studies + ul > li > a {
-  display: block;
-  padding: 1rem 0;
-  font-size: 1.15rem;
-  font-weight: 400;
-  line-height: 1.35;
-  color: var(--link);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-}
-.home #case-studies + ul > li > a:hover { text-decoration-thickness: 2px; }
-
-.home h4 { font-weight: 400; font-size: 1.05rem; }
+.home .content > h4 { font-weight: 400; font-size: 1.05rem; }
 
 /* About page headshot */
 .headshot {
@@ -303,6 +280,83 @@ sup { line-height: 0; }
 .home #footnote-links { font-size: 0.9rem; margin-bottom: 0.5rem; }
 .home #footnote-links + .footnotes { margin-top: 0; }
 
-/* Tighten the gap between the case study list and the rule after it */
-.home #case-studies + ul { margin-bottom: 0; }
-.home #case-studies + ul + hr { margin-top: 1.25rem; }
+
+/* Home page: case study and article cards */
+
+.post-cards {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+@media (min-width: 40em) {
+  .post-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.post-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0;
+  padding: 1.1rem 1.25rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  transition: border-color 0.15s ease;
+}
+.post-card:hover { border-color: var(--link); }
+
+.post-card-type {
+  display: inline-block;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0.3em 0.7em 0.35em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--link);
+}
+.post-card-type.is-article { color: var(--accent); }
+
+.home .post-card-title {
+  margin: 0.8rem 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.post-card-title a { text-decoration: none; }
+.post-card-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+
+.post-card-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.post-card-cta {
+  margin-top: auto;
+  align-self: flex-end;
+  padding-top: 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+.post-card:hover .post-card-cta { transform: translateX(3px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .post-card, .post-card-cta { transition: none; }
+  .post-card:hover .post-card-cta { transform: none; }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
