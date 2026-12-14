@@ -1,6 +1,10 @@
 ---
 layout: default
 title: "Case Study: From Shadow IT to Enterprise Pilot"
+type: Case Study
+date: 2026-11-24 12:53:52 -0600
+reading_time: "7–8 min"
+card_title: "From Shadow IT to Enterprise Pilot"
 ---
 
 

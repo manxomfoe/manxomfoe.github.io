@@ -1,6 +1,10 @@
 ---
 layout: default
 title: "Case Study: Automating Figma AI Credit Triage"
+type: Case Study
+date: 2026-11-24 13:37:20 -0600
+reading_time: "2 min"
+card_title: "Automating Figma AI Credit Triage"
 ---
 
 # Automating Figma AI Credit Triage via Admin Email Workflows

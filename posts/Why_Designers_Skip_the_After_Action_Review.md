@@ -1,6 +1,10 @@
 ---
 layout: default
 title: "Article: Why Designers Skip the After-Action Review—and What We Lose When We Do"
+type: Article
+date: 2026-12-07 14:29:04 -0600
+reading_time: "7–10 min"
+card_title: "Why Designers Skip the After-Action Review"
 ---
 
 # Why Designers Skip the After-Action Review—and What We Lose When We Do
