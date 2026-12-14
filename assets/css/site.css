@@ -334,7 +334,16 @@ sup { line-height: 0; }
   line-height: 1.3;
 }
 .post-card-title a { text-decoration: none; }
-.post-card-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+/* The title link stretches over the whole card, so anywhere that shows the hover state is clickable */
+.post-card-title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.post-card:hover .post-card-title a { text-decoration: underline; text-decoration-thickness: 1px; }
+.post-card-title a:focus-visible { outline: none; }
+.post-card:has(.post-card-title a:focus-visible) { outline: 2px solid var(--link); outline-offset: 2px; }
 
 .post-card-meta {
   margin: 0;
