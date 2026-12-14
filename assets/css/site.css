@@ -312,12 +312,17 @@ sup { line-height: 0; }
   display: inline-block;
   font-size: 0.72rem;
   line-height: 1;
-  padding: 0.3em 0.7em 0.35em;
+  /* Source Sans sits high in its line box, so pad the top a little more to center the capitals */
+  padding: 0.38em 0.7em 0.3em;
   border: 1px solid currentColor;
   border-radius: 999px;
   color: var(--link);
 }
 .post-card-type.is-article { color: var(--accent); }
+/* Where supported, trim the line box to cap height and baseline for exact centering */
+@supports (text-box: trim-both cap alphabetic) {
+  .post-card-type { padding: 0.45em 0.7em; text-box: trim-both cap alphabetic; }
+}
 
 .home .post-card-title {
   margin: 0.8rem 0 0.5rem;
