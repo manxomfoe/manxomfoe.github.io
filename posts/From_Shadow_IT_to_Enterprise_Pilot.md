@@ -22,8 +22,6 @@ Reading Time: **7-8 minutes**
 
 ---
 
-# _Case Study_
-
 ## Situation
 
 `What was breaking or missing at scale?`

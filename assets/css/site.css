@@ -310,7 +310,7 @@ sup { line-height: 0; }
 }
 .post-card:hover { border-color: var(--link); }
 
-.post-card-type {
+.post-card-type, .post-type {
   display: inline-block;
   font-family: "Noto Sans", "Source Sans 3", sans-serif;
   font-size: 0.72rem;
@@ -321,10 +321,10 @@ sup { line-height: 0; }
   border-radius: 999px;
   color: var(--accent);
 }
-.post-card-type.is-article { color: var(--link); }
+.post-card-type.is-article, .post-type.is-article { color: var(--link); }
 /* Where supported, trim the line box to cap height and baseline for exact centering */
 @supports (text-box: trim-both cap alphabetic) {
-  .post-card-type { padding: 0.45em 0.7em; text-box: trim-both cap alphabetic; }
+  .post-card-type, .post-type { padding: 0.45em 0.7em; text-box: trim-both cap alphabetic; }
 }
 
 .home .post-card-title {
@@ -377,3 +377,10 @@ sup { line-height: 0; }
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* Post pages: the same pill as the home page cards, a little larger, above the title */
+.post-type-page {
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+.post-type-page + h1 { margin-top: 0; }

@@ -25,6 +25,9 @@
       </nav>
     </header>
     <main class="content">
+{%- if page.type %}
+      <span class="post-type post-type-page{% if page.type == 'Article' %} is-article{% endif %}">{{ page.type }}</span>
+{%- endif %}
 {{ content }}
     </main>
   </body>
