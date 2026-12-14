@@ -316,9 +316,9 @@ sup { line-height: 0; }
   padding: 0.38em 0.7em 0.3em;
   border: 1px solid currentColor;
   border-radius: 999px;
-  color: var(--link);
+  color: var(--accent);
 }
-.post-card-type.is-article { color: var(--accent); }
+.post-card-type.is-article { color: var(--link); }
 /* Where supported, trim the line box to cap height and baseline for exact centering */
 @supports (text-box: trim-both cap alphabetic) {
   .post-card-type { padding: 0.45em 0.7em; text-box: trim-both cap alphabetic; }
