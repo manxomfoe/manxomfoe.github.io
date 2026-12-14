@@ -4,6 +4,8 @@
 @font-face { font-family: "Source Sans 3"; src: url("../fonts/source-sans-3-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Source Sans 3"; src: url("../fonts/source-sans-3-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 @font-face { font-family: "Source Sans 3"; src: url("../fonts/source-sans-3-latin-600-italic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap; }
+/* Noto Sans is wider than Source Sans, so it reads better at the small size of the card pills */
+@font-face { font-family: "Noto Sans"; src: url("../fonts/noto-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 
 :root {
   --bg: #ffffff;
@@ -310,10 +312,11 @@ sup { line-height: 0; }
 
 .post-card-type {
   display: inline-block;
+  font-family: "Noto Sans", "Source Sans 3", sans-serif;
   font-size: 0.72rem;
   line-height: 1;
-  /* Source Sans sits high in its line box, so pad the top a little more to center the capitals */
-  padding: 0.38em 0.7em 0.3em;
+  /* Fallback for browsers without text-box trim; the top pad is a touch larger to center the capitals */
+  padding: 0.36em 0.7em 0.32em;
   border: 1px solid currentColor;
   border-radius: 999px;
   color: var(--accent);
